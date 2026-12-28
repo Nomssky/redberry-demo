@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redberry Floral Chicago | Wedding &amp; Event Florist (Concept Demo)</title>
+<meta name="description" content="A website concept for Redberry Floral Chicago, a wedding and event florist in Chicago, Illinois. Independent demo by Kresna Studio, not the official site.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1C3126">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Redberry Floral Chicago | Wedding &amp; Event Florist (Concept Demo)">
+<meta property="og:description" content="Flowers for Chicago weddings, events and the holiday table. A website concept by Kresna Studio, not the official site.">
+<meta property="og:image" content="assets/img/hero-skyline-bride.webp">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/bodonimoda-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bodonimoda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero-skyline-bride.webp" as="image" type="image/webp" fetchpriority="high">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400 700;font-display:swap;src:url("assets/fonts/bodonimoda-normal.woff2") format("woff2");}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400 700;font-display:swap;src:url("assets/fonts/bodonimoda-italic.woff2") format("woff2");}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 700;font-display:swap;src:url("assets/fonts/manrope-normal.woff2") format("woff2");}
+
+:root{
+  --paper:#F6EFE3;--cream:#FCF8F0;--cream-2:#FBF6EC;--sand:#EFE3D2;
+  --forest:#1C3126;--forest-2:#2A4637;--forest-deep:#13231A;
+  --berry:#8E1E2E;--berry-deep:#701623;--berry-bright:#B33242;--blush:#F4C7BE;--blush-2:#EAC3BB;
+  --ink:#1F2A23;--body:#3E4A41;--muted:#5F695F;
+  --line:rgba(28,49,38,.16);--line-strong:rgba(28,49,38,.32);--line-light:rgba(246,239,227,.16);
+  --serif:"Bodoni Moda","Didot","Bodoni MT",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1360px;--gutter:clamp(18px,4.2vw,56px);
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip;}
+html.lb-open,html.lb-open body{overflow:hidden;}
+body{margin:0;background-color:var(--paper);color:var(--body);font-family:var(--sans);font-size:1rem;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.11 0 0 0 0 0.07 0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");}
+img{display:block;max-width:100%;height:auto;}
+h1,h2,h3,p,figure,blockquote,ul,ol,dl,dd,fieldset{margin:0;}
+ul,ol{padding:0;list-style:none;}
+fieldset{border:0;padding:0;min-width:0;}
+a{color:inherit;}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;}
+em{font-style:italic;}
+::selection{background:var(--berry);color:var(--cream);}
+:focus-visible{outline:2.5px solid var(--berry);outline-offset:3px;border-radius:3px;}
+.on-dark :focus-visible,.site-foot :focus-visible,.mnav :focus-visible,.lb :focus-visible{outline-color:var(--cream);}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.skip{position:fixed;left:12px;top:-140px;z-index:300;display:inline-flex;align-items:center;min-height:46px;padding:0 18px;background:var(--forest);color:var(--cream);font-weight:700;font-size:.84rem;text-decoration:none;border-radius:4px;}
+.skip:focus{top:12px;}
+#main:focus{outline:none;}
+section[id]{scroll-margin-top:88px;}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter);}
+.svg-sprite{position:absolute;width:0;height:0;overflow:hidden;}
+.ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.sprig{width:30px;height:38px;flex:none;color:var(--forest);}
+.on-dark{--berry:#E6808A;}
+
+/* Demo notice */
+.demo-bar{position:relative;z-index:90;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;padding:9px 16px;background:var(--forest-deep);color:#F1E8D8;font-size:.76rem;font-weight:600;line-height:1.45;text-align:center;}
+.demo-bar__tag{display:inline-block;flex:none;padding:4px 10px 3px;background:var(--berry-bright);color:#FFF7EA;border-radius:999px;font-size:.6rem;font-weight:700;letter-spacing:.16em;line-height:1.2;text-transform:uppercase;}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:80;background:rgba(246,239,227,.92);backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blur(12px) saturate(1.1);border-bottom:1px solid var(--line);transition:box-shadow .25s ease;}
+.site-head.is-scrolled{box-shadow:0 12px 30px -26px rgba(28,49,38,.55);}
+.site-head__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;color:var(--forest);text-decoration:none;flex:none;}
+.brand__txt{display:flex;flex-direction:column;gap:4px;}
+.brand__name{font-family:var(--serif);font-weight:500;font-size:1.72rem;line-height:.95;letter-spacing:-.015em;color:currentColor;}
+.brand__sub{font-size:.55rem;font-weight:700;letter-spacing:.24em;line-height:1;text-transform:uppercase;color:var(--muted);}
+.nav{display:flex;align-items:center;gap:clamp(8px,1.8vw,28px);margin-left:auto;}
+.nav__link{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-size:.87rem;font-weight:600;color:var(--forest);text-decoration:none;white-space:nowrap;transition:color .2s;}
+.nav__link::after{content:"";position:absolute;left:4px;right:4px;bottom:8px;height:1.5px;background:var(--berry);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;}
+.nav__link:hover{color:var(--berry);}
+.nav__link:hover::after{transform:scaleX(1);}
+.nav__cta{margin-left:4px;}
+.menu-btn{display:none;align-items:center;gap:9px;min-height:46px;padding:0 16px;border:1px solid rgba(28,49,38,.4);border-radius:999px;color:var(--forest);font-size:.7rem;font-weight:700;letter-spacing:.16em;line-height:1;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s;}
+.menu-btn:hover{background:var(--forest);border-color:var(--forest);color:var(--cream);}
+.menu-btn__lines{display:inline-flex;flex-direction:column;gap:4px;width:16px;}
+.menu-btn__lines i{display:block;height:1.5px;background:currentColor;border-radius:2px;}
+
+/* Buttons and links */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:1px solid transparent;border-radius:999px;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.14em;line-height:1.2;text-transform:uppercase;text-align:center;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .2s;}
+.btn .ico{width:17px;height:17px;transition:transform .25s;}
+.btn:hover .ico{transform:translateX(3px);}
+.btn:active{transform:translateY(1px);}
+.btn--berry{background:var(--berry);border-color:var(--berry);color:var(--cream);}
+.btn--berry:hover{background:var(--berry-deep);border-color:var(--berry-deep);}
+.btn--forest{background:var(--forest);border-color:var(--forest);color:var(--cream);}
+.btn--forest:hover{background:var(--forest-2);border-color:var(--forest-2);}
+.btn--cream{background:var(--cream);border-color:var(--cream);color:var(--forest);}
+.btn--cream:hover{background:#fff;border-color:#fff;}
+.btn--ghost{background:transparent;border-color:rgba(28,49,38,.45);color:var(--forest);}
+.btn--ghost:hover{background:var(--forest);border-color:var(--forest);color:var(--cream);}
+.btn--sm{min-height:44px;padding:0 20px;font-size:.72rem;}
+.btn--wide{width:100%;min-height:54px;}
+.link-arrow{display:inline-flex;align-items:center;gap:9px;min-height:48px;font-size:.78rem;font-weight:700;letter-spacing:.14em;line-height:1.25;text-transform:uppercase;color:var(--berry);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px;text-decoration-color:rgba(142,30,46,.45);transition:color .2s,text-decoration-color .2s;}
+.link-arrow:hover{color:var(--berry-deep);text-decoration-color:currentColor;}
+.link-arrow .ico{width:17px;height:17px;transition:transform .25s;}
+.link-arrow:hover .ico{transform:translateX(3px);}
+.on-dark .link-arrow{color:var(--cream);text-decoration-color:rgba(246,239,227,.45);}
+.on-dark .link-arrow:hover{color:var(--blush);text-decoration-color:currentColor;}
+
+/* Shared type */
+.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:20px;color:var(--berry);font-size:.7rem;font-weight:700;letter-spacing:.24em;line-height:1.2;text-transform:uppercase;}
+.eyebrow::before{content:"";width:28px;height:1px;flex:none;background:currentColor;}
+.on-dark .eyebrow{color:var(--blush-2);}
+.section{padding:clamp(64px,8.5vw,116px) 0;}
+.section--cream{background:var(--cream-2);}
+.section-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.3vw,3.7rem);line-height:1.04;letter-spacing:-.022em;color:var(--forest);text-wrap:balance;}
+.section-title em{font-style:italic;color:var(--berry);}
+.split-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(18px,4vw,64px);align-items:end;margin-bottom:clamp(18px,3vw,30px);}
+.split-head .eyebrow{margin-bottom:18px;}
+.split-head__note{justify-self:end;max-width:38ch;margin:0 0 4px;font-size:.98rem;line-height:1.72;color:var(--body);}
+
+/* Hero */
+.hero{position:relative;overflow:clip;padding-top:clamp(30px,4.6vw,60px);padding-bottom:clamp(48px,6vw,88px);}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);gap:clamp(30px,5vw,80px);align-items:center;}
+.hero__copy{max-width:610px;}
+.hero__title{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,6vw,5.5rem);line-height:.98;letter-spacing:-.025em;color:var(--forest);margin-bottom:24px;text-wrap:balance;}
+.hero__title em{font-style:italic;color:var(--berry);}
+.hero__lede{max-width:47ch;margin-bottom:30px;font-size:clamp(1rem,1.2vw,1.14rem);line-height:1.72;color:var(--body);}
+.hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-bottom:34px;}
+.hero__facts{display:flex;flex-wrap:wrap;gap:14px 40px;padding:20px 0 0;border-top:1px solid var(--line);}
+.hero__facts li{display:flex;flex-direction:column;gap:6px;font-size:.92rem;font-weight:600;line-height:1.3;color:var(--forest);}
+.hero__facts span{font-size:.62rem;font-weight:700;letter-spacing:.2em;line-height:1;text-transform:uppercase;color:var(--muted);}
+.hero__fig{position:relative;justify-self:end;width:100%;max-width:500px;min-width:0;}
+.hero__frame{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 6px 6px;background:#E5D7C2;box-shadow:0 40px 70px -46px rgba(28,49,38,.55);}
+.hero__frame img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;}
+.hero__fig::before{content:"";position:absolute;inset:20px -20px -20px 20px;border:1px solid rgba(142,30,46,.34);border-radius:999px 999px 6px 6px;pointer-events:none;}
+.hero__fig figcaption{margin-top:16px;font-family:var(--serif);font-style:italic;font-size:1rem;line-height:1.4;color:var(--muted);text-align:center;}
+.hero__note{position:absolute;left:-26px;bottom:66px;z-index:3;display:flex;align-items:center;gap:12px;max-width:262px;padding:14px 18px 14px 14px;background:var(--cream);border:1px solid rgba(28,49,38,.12);border-radius:6px;box-shadow:0 24px 40px -24px rgba(28,49,38,.5);}
+.hero__note strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.08rem;line-height:1.22;color:var(--forest);}
+.hero__note span{display:block;margin-top:5px;font-size:.6rem;font-weight:700;letter-spacing:.18em;line-height:1.3;text-transform:uppercase;color:var(--berry);}
+
+/* Marquee */
+.marquee{overflow:hidden;padding:15px 0;background:var(--forest);color:var(--cream);--berry:#E6808A;}
+.marquee__track{display:flex;width:max-content;animation:marquee 42s linear infinite;}
+.marquee:hover .marquee__track{animation-play-state:paused;}
+.marquee__group{display:flex;align-items:center;flex:none;}
+.marquee__group li{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,1.9vw,1.55rem);line-height:1.2;white-space:nowrap;}
+.marquee__group .sprig{width:20px;height:26px;color:var(--cream);}
+@keyframes marquee{to{transform:translateX(-50%);}}
+@media (prefers-reduced-motion:reduce){
+  .marquee__track{animation:none;width:100%;justify-content:center;}
+  .marquee__group[data-dup]{display:none;}
+  .marquee__group{flex-wrap:wrap;justify-content:center;row-gap:4px;}
+}
+
+/* Intro */
+.intro{position:relative;overflow:clip;}
+.intro .wrap{position:relative;z-index:1;}
+.deco{position:absolute;pointer-events:none;user-select:none;z-index:0;}
+.deco--intro{top:9%;right:3%;width:clamp(120px,15vw,210px);height:auto;color:rgba(142,30,46,.08);transform:rotate(16deg);}
+.intro__title{max-width:17ch;margin-bottom:clamp(32px,4.6vw,56px);font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.5vw,3.95rem);line-height:1.02;letter-spacing:-.022em;color:var(--forest);text-wrap:balance;}
+.intro__title em{font-style:italic;color:var(--berry);}
+.intro__grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(30px,6vw,92px);align-items:start;}
+.intro__copy p{max-width:57ch;margin-bottom:20px;font-size:clamp(1.02rem,1.25vw,1.16rem);line-height:1.78;color:var(--body);}
+.intro__copy p:last-child{margin-bottom:0;}
+.drop::first-letter{float:left;padding:6px 8px 0 0;font-family:var(--serif);font-weight:500;font-size:3.7em;line-height:.8;color:var(--berry);}
+.intro__mark{display:flex;align-items:center;gap:14px;margin-top:24px;color:var(--forest);}
+.intro__mark .sprig{width:22px;height:28px;}
+.intro__mark i{display:block;width:64px;height:1px;background:rgba(28,49,38,.3);}
+.glance{margin:0;padding:6px 26px;background:var(--cream);border:1px solid rgba(28,49,38,.14);border-radius:6px;box-shadow:0 28px 50px -42px rgba(28,49,38,.4);}
+.glance__row{display:grid;grid-template-columns:100px minmax(0,1fr);gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(28,49,38,.12);}
+.glance__row:last-child{border-bottom:0;}
+.glance dt{font-size:.62rem;font-weight:700;letter-spacing:.18em;line-height:1.4;text-transform:uppercase;color:var(--muted);}
+.glance dd{min-width:0;font-size:.94rem;font-weight:500;line-height:1.5;color:var(--forest);overflow-wrap:anywhere;}
+.glance a{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:-8px 0;font-weight:600;color:var(--forest);text-decoration:underline;text-decoration-color:rgba(142,30,46,.5);text-underline-offset:4px;}
+.glance a:hover{color:var(--berry);}
+.glance a .ico{width:14px;height:14px;}
+
+/* Services */
+.srv{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5.5vw,80px);align-items:center;margin-top:clamp(40px,5.5vw,68px);}
+.srv__fig{width:100%;margin:0;overflow:hidden;border-radius:6px;background:#E7DAC6;box-shadow:0 34px 60px -46px rgba(28,49,38,.5);}
+.srv__fig img{width:100%;height:100%;object-fit:cover;}
+.srv__fig--wide{aspect-ratio:16/11;}
+.srv__fig--tall{aspect-ratio:4/5;max-width:430px;justify-self:end;}
+.srv__body{max-width:530px;}
+.srv__num{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-style:italic;font-size:1.35rem;line-height:1;color:var(--berry);}
+.srv__num::after{content:"";width:46px;height:1px;background:rgba(142,30,46,.45);}
+.srv__title{margin:12px 0 16px;font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,3.6vw,3.15rem);line-height:1.05;letter-spacing:-.02em;color:var(--forest);}
+.srv__text{margin-bottom:22px;font-size:1.02rem;line-height:1.76;color:var(--body);}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;}
+.tags li{padding:8px 14px;background:rgba(252,248,240,.55);border:1px solid rgba(28,49,38,.24);border-radius:999px;font-size:.66rem;font-weight:700;letter-spacing:.14em;line-height:1.1;text-transform:uppercase;color:var(--forest);}
+.srv__foot{margin-top:clamp(40px,5vw,60px);padding-top:26px;border-top:1px solid var(--line);font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.5;color:var(--body);}
+.srv__foot a{display:inline-flex;align-items:center;min-height:44px;font-family:var(--sans);font-style:normal;font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--berry);text-underline-offset:5px;text-decoration-thickness:1.5px;}
+.srv__foot a:hover{color:var(--berry-deep);}
+
+/* Holiday */
+.holiday{position:relative;overflow:hidden;padding:clamp(68px,8.5vw,114px) 0;background:var(--forest);color:var(--cream);--berry:#E6808A;}
+.holiday::after{content:"December";position:absolute;right:-.06em;bottom:-.12em;z-index:0;font-family:var(--serif);font-style:italic;font-size:clamp(7rem,19vw,17rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(246,239,227,.11);white-space:nowrap;pointer-events:none;user-select:none;}
+.holiday .wrap{position:relative;z-index:1;}
+.holiday__grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(34px,6vw,88px);align-items:center;}
+.holiday__print{width:100%;max-width:500px;justify-self:end;padding:12px 12px 16px;background:var(--cream);border-radius:4px;box-shadow:0 36px 70px -34px rgba(0,0,0,.65);transform:rotate(-1.1deg);}
+.holiday__print img{width:100%;border-radius:2px;}
+.holiday__print figcaption{padding:12px 6px 0;text-align:center;font-size:.62rem;font-weight:700;letter-spacing:.18em;line-height:1.55;text-transform:uppercase;color:#566157;}
+.holiday__copy{max-width:560px;}
+.holiday__title{margin-bottom:20px;font-family:var(--serif);font-weight:400;font-size:clamp(2.15rem,4.4vw,3.8rem);line-height:1.03;letter-spacing:-.022em;color:var(--cream);text-wrap:balance;}
+.holiday__title em{font-style:italic;color:var(--blush);}
+.holiday__copy p{max-width:52ch;margin-bottom:18px;font-size:1.03rem;line-height:1.78;color:rgba(246,239,227,.87);}
+.holiday__list{max-width:500px;margin:26px 0 30px;}
+.holiday__list li{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line-light);font-size:.96rem;font-weight:500;line-height:1.4;color:var(--cream);}
+.holiday__list li:first-child{border-top:1px solid var(--line-light);}
+.holiday__list .dot{width:6px;height:6px;flex:none;border-radius:50%;background:#E6808A;}
+.holiday__actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;}
+
+/* Work */
+.work__filters{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:24px 0 34px;}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--line-strong);border-radius:999px;background:transparent;color:var(--forest);font-size:.72rem;font-weight:700;letter-spacing:.14em;line-height:1;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s;}
+.chip:hover{border-color:var(--berry);color:var(--berry);}
+.chip[aria-pressed="true"]{background:var(--berry);border-color:var(--berry);color:var(--cream);}
+.chip__n{font-size:.68rem;font-weight:600;opacity:.72;}
+.work__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(14px,2vw,26px);row-gap:clamp(26px,4vw,46px);align-items:start;}
+.g-item{min-width:0;}
+.g-item[hidden]{display:none;}
+.g-open{display:flex;flex-direction:column;width:100%;border-radius:4px;text-align:left;color:inherit;}
+.g-media{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:#E7DAC6;box-shadow:0 22px 44px -38px rgba(28,49,38,.55);}
+.g-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);}
+.g-open:hover .g-media img,.g-open:focus-visible .g-media img{transform:scale(1.045);}
+.g-view{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;min-height:32px;padding:0 13px;background:rgba(252,248,240,.95);border-radius:999px;font-size:.62rem;font-weight:700;letter-spacing:.16em;line-height:1;text-transform:uppercase;color:var(--forest);opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s;}
+.g-open:hover .g-view,.g-open:focus-visible .g-view{opacity:1;transform:none;}
+.g-meta{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:4px;align-items:baseline;padding:12px 2px 0;}
+.g-num{font-family:var(--serif);font-style:italic;font-size:1.02rem;line-height:1;color:var(--berry);}
+.g-title{font-family:var(--serif);font-weight:500;font-size:clamp(1.06rem,1.5vw,1.24rem);line-height:1.28;color:var(--forest);transition:color .2s;}
+.g-open:hover .g-title{color:var(--berry);}
+.g-cat{grid-column:2;font-size:.62rem;font-weight:700;letter-spacing:.2em;line-height:1.2;text-transform:uppercase;color:var(--muted);}
+.work__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:clamp(40px,5vw,62px);padding-top:26px;border-top:1px solid var(--line);}
+.work__foot p{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.7vw,1.35rem);line-height:1.4;color:var(--forest);}
+@media (min-width:901px){
+  .g-item:nth-child(3n+2){margin-top:44px;}
+}
+
+/* Inquire */
+.inquire{position:relative;overflow:clip;background:var(--sand);}
+.inquire::before{content:"";position:absolute;top:-140px;right:-160px;width:540px;height:540px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(142,30,46,.11),rgba(142,30,46,0) 70%);pointer-events:none;}
+.inquire .wrap{position:relative;z-index:1;}
+.inquire__grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(34px,6vw,84px);align-items:start;}
+.inquire__copy .section-title{margin-bottom:20px;}
+.inquire__copy > p{max-width:48ch;margin-bottom:26px;font-size:1.03rem;line-height:1.76;color:var(--body);}
+.email-line{display:block;margin-bottom:4px;}
+.email-link{display:inline-flex;align-items:center;min-height:48px;padding:2px 0;font-family:var(--serif);font-weight:500;font-size:clamp(1.24rem,2.9vw,2.2rem);line-height:1.25;letter-spacing:-.01em;color:var(--forest);text-decoration:underline;text-decoration-color:rgba(142,30,46,.55);text-decoration-thickness:2px;text-underline-offset:8px;overflow-wrap:anywhere;transition:color .2s,text-decoration-color .2s;}
+.email-link:hover{color:var(--berry);text-decoration-color:currentColor;}
+.copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px;}
+.copy-status{font-size:.82rem;font-weight:600;line-height:1.5;color:var(--forest);}
+.inquire__ig{max-width:44ch;font-size:.95rem;line-height:1.72;color:var(--body);}
+.inquire__ig a{display:inline-flex;align-items:center;gap:4px;min-height:44px;font-weight:600;color:var(--forest);text-decoration:underline;text-decoration-color:rgba(142,30,46,.5);text-underline-offset:4px;}
+.inquire__ig a:hover{color:var(--berry);}
+.inquire__ig a .ico{width:14px;height:14px;}
+.note{background:var(--cream);border:1px solid rgba(28,49,38,.14);border-radius:8px;padding:clamp(24px,3vw,38px);box-shadow:0 34px 66px -48px rgba(28,49,38,.5);}
+.note__eyebrow{display:block;margin-bottom:8px;font-size:.64rem;font-weight:700;letter-spacing:.22em;line-height:1;text-transform:uppercase;color:var(--berry);}
+.note__title{margin-bottom:20px;font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.6vw,2.05rem);line-height:1.12;color:var(--forest);}
+.pick legend{padding:0;margin-bottom:10px;font-size:.64rem;font-weight:700;letter-spacing:.2em;line-height:1;text-transform:uppercase;color:var(--muted);}
+.pick__opts{display:flex;flex-wrap:wrap;gap:8px;}
+.pick input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;}
+.pick label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(28,49,38,.3);border-radius:999px;font-size:.84rem;font-weight:600;line-height:1;color:var(--forest);cursor:pointer;user-select:none;transition:background .2s,color .2s,border-color .2s;}
+.pick label:hover{border-color:var(--berry);color:var(--berry);}
+.pick input:checked + label{background:var(--forest);border-color:var(--forest);color:var(--cream);}
+.pick input:focus-visible + label{outline:2.5px solid var(--berry);outline-offset:3px;}
+.note__sub{margin:26px 0 8px;font-family:var(--serif);font-weight:500;font-size:1.28rem;line-height:1.2;color:var(--forest);}
+.checklist{margin-bottom:26px;}
+.checklist li{display:flex;align-items:flex-start;gap:10px;padding:7px 0;font-size:.94rem;line-height:1.5;color:var(--body);}
+.checklist .ico{width:16px;height:16px;margin-top:3px;color:var(--berry);stroke-width:2;}
+.note__fine{margin-top:12px;text-align:center;font-size:.78rem;line-height:1.6;color:var(--muted);}
+
+/* Footer */
+.site-foot{position:relative;overflow:hidden;padding:clamp(56px,7vw,86px) 0 26px;background:var(--forest);color:var(--cream);--berry:#E6808A;}
+.foot__grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);padding-bottom:40px;}
+.foot__brand .brand{color:var(--cream);}
+.foot__brand .brand__sub{color:rgba(246,239,227,.66);}
+.foot__brand p{max-width:34ch;margin-top:18px;font-size:.96rem;line-height:1.7;color:rgba(246,239,227,.83);}
+.foot-h{margin:8px 0 8px;font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.22em;line-height:1;text-transform:uppercase;color:var(--blush-2);}
+.foot-list{display:flex;flex-direction:column;}
+.foot-list a,.foot-list span{display:inline-flex;align-items:center;gap:8px;min-height:44px;max-width:100%;font-size:.94rem;color:rgba(246,239,227,.88);text-decoration:none;width:fit-content;}
+.foot-list a:hover{color:var(--blush);text-decoration:underline;text-underline-offset:5px;}
+.foot-list .ico{width:14px;height:14px;}
+.foot-list .addr{overflow-wrap:anywhere;font-size:.92rem;color:rgba(246,239,227,.85);}
+.foot__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding-top:22px;border-top:1px solid var(--line-light);}
+.foot__bottom p{font-size:.78rem;line-height:1.65;color:rgba(246,239,227,.72);}
+.foot__bottom strong{font-weight:600;color:var(--cream);}
+
+/* Mobile menu */
+.mnav{position:fixed;inset:0;width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:var(--forest);color:var(--cream);--berry:#E6808A;overflow-y:auto;}
+.mnav::backdrop{background:rgba(9,16,12,.6);}
+.mnav[open]{display:flex;flex-direction:column;animation:mnavIn .32s cubic-bezier(.2,.7,.2,1);}
+@keyframes mnavIn{from{opacity:0;transform:translateY(-10px);}to{opacity:1;transform:none;}}
+.mnav__top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:12px clamp(18px,5vw,40px);border-bottom:1px solid var(--line-light);}
+.mnav .brand{color:var(--cream);}
+.mnav .brand__sub{color:rgba(246,239,227,.68);}
+.mnav__close{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border:1px solid rgba(246,239,227,.36);border-radius:999px;color:var(--cream);font-size:.7rem;font-weight:700;letter-spacing:.16em;line-height:1;text-transform:uppercase;transition:background .2s,color .2s;}
+.mnav__close:hover{background:var(--cream);color:var(--forest);}
+.mnav__nav{display:flex;flex-direction:column;padding:clamp(14px,3.5vh,32px) clamp(18px,5vw,40px);}
+.mnav__link{display:flex;align-items:baseline;gap:16px;min-height:64px;padding:14px 0;border-bottom:1px solid var(--line-light);color:var(--cream);text-decoration:none;}
+.mnav__link .num{width:24px;flex:none;font-size:.66rem;font-weight:700;letter-spacing:.16em;color:var(--blush-2);}
+.mnav__link .txt{font-family:var(--serif);font-size:clamp(1.9rem,8vw,2.5rem);line-height:1.1;letter-spacing:-.01em;transition:color .2s;}
+.mnav__link:hover .txt,.mnav__link:focus-visible .txt{font-style:italic;color:var(--blush);}
+.mnav__foot{display:flex;flex-direction:column;gap:12px;margin-top:auto;padding:clamp(20px,4vh,34px) clamp(18px,5vw,40px) max(26px,env(safe-area-inset-bottom));background:rgba(0,0,0,.16);}
+.mnav__foot .btn{width:100%;}
+.mnav__ig{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;font-size:.92rem;font-weight:600;color:var(--cream);text-underline-offset:5px;}
+.mnav__ig .ico{width:15px;height:15px;}
+.mnav__note{text-align:center;font-size:.74rem;line-height:1.55;color:rgba(246,239,227,.68);}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:#0F1C15;color:var(--cream);--berry:#E6808A;overflow:hidden;}
+.lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;}
+.lb::backdrop{background:rgba(9,16,12,.8);}
+.lb__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(14px,3vw,28px);border-bottom:1px solid var(--line-light);}
+.lb__count{font-size:.72rem;font-weight:700;letter-spacing:.18em;line-height:1;color:rgba(246,239,227,.8);}
+.lb__close{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid rgba(246,239,227,.34);border-radius:50%;color:var(--cream);transition:background .2s,color .2s;}
+.lb__close:hover{background:var(--cream);color:var(--forest);}
+.lb__fig{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:0;padding:clamp(10px,2.4vh,22px) clamp(12px,3vw,30px);overflow:hidden;}
+.lb__img{flex:0 1 auto;min-height:0;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 224px);object-fit:contain;border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);}
+.lb__cap{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;}
+.lb__cat{font-size:.64rem;font-weight:700;letter-spacing:.2em;line-height:1;text-transform:uppercase;color:var(--blush-2);}
+.lb__title{font-family:var(--serif);font-weight:400;font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.22;color:var(--cream);}
+.lb__foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(14px,3vw,28px) max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--line-light);}
+.lb__nav-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border:1px solid rgba(246,239,227,.34);border-radius:999px;color:var(--cream);font-size:.7rem;font-weight:700;letter-spacing:.14em;line-height:1;text-transform:uppercase;transition:background .2s,color .2s,opacity .2s;}
+.lb__nav-btn:hover{background:var(--cream);color:var(--forest);}
+.lb__nav-btn:disabled{opacity:.35;pointer-events:none;}
+.lb__hint{font-size:.72rem;letter-spacing:.05em;color:rgba(246,239,227,.62);text-align:center;}
+
+/* Reveal */
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1);}
+.js .reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1020px){
+  .nav,.nav__cta{display:none;}
+  .menu-btn{display:inline-flex;}
+  .site-head__in{min-height:66px;}
+}
+@media (max-width:960px){
+  .hero__grid{grid-template-columns:minmax(0,1fr);gap:36px;}
+  .hero__copy{max-width:640px;}
+  .hero__fig{justify-self:center;max-width:470px;}
+  .intro__grid{grid-template-columns:minmax(0,1fr);gap:30px;}
+  .glance{max-width:560px;}
+  .srv{grid-template-columns:minmax(0,1fr);gap:26px;}
+  .srv--flip .srv__fig{justify-self:start;}
+  .srv__fig--tall{max-width:400px;}
+  .srv__body{max-width:600px;}
+  .split-head{grid-template-columns:minmax(0,1fr);gap:14px;}
+  .split-head__note{justify-self:start;max-width:52ch;}
+  .holiday__grid{grid-template-columns:minmax(0,1fr);gap:38px;}
+  .holiday__print{justify-self:center;max-width:460px;transform:rotate(-.9deg);}
+  .holiday__copy{max-width:600px;}
+  .work__grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .inquire__grid{grid-template-columns:minmax(0,1fr);gap:34px;}
+  .note{max-width:580px;}
+  .foot__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .foot__brand{grid-column:1/-1;}
+}
+@media (max-width:640px){
+  section[id]{scroll-margin-top:78px;}
+  .hero__fig{max-width:420px;}
+  .hero__fig::before{inset:14px -12px -12px 14px;}
+  .g-view{display:none;}
+  .work__grid{column-gap:12px;row-gap:26px;}
+  .g-meta{grid-template-columns:minmax(0,1fr);row-gap:5px;padding-top:10px;}
+  .g-num{display:none;}
+  .g-title{font-size:1.02rem;line-height:1.25;}
+  .g-cat{grid-column:1;font-size:.58rem;}
+  .lb__hint{display:none;}
+  .deco--intro{display:none;}
+}
+@media (max-width:560px){
+  .hero__note{position:relative;left:auto;bottom:auto;margin:-38px 0 0 12px;max-width:250px;}
+  .hero__fig figcaption{margin-top:14px;text-align:left;padding-left:4px;}
+  .hero__facts{gap:14px 26px;}
+  .hero__actions{gap:6px 16px;}
+  .holiday__print{transform:none;}
+  .glance{padding:4px 18px;}
+  .glance__row{grid-template-columns:minmax(0,1fr);gap:3px;padding:12px 0;}
+  .foot__grid{grid-template-columns:minmax(0,1fr);gap:22px;}
+  .foot__brand{grid-column:auto;}
+  .foot__bottom{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:380px){
+  .brand__name{font-size:1.55rem;}
+  .brand__sprig{width:26px;height:33px;}
+  .menu-btn{padding:0 14px;}
+  .work__grid{grid-template-columns:minmax(0,1fr);row-gap:28px;}
+  .g-title{font-size:1.16rem;}
+  .g-meta{padding-top:11px;}
+  .lb__nav-btn{padding:0 14px;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .js .reveal{opacity:1 !important;transform:none !important;transition:none !important;}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;}
+  .marquee__track{animation:none !important;}
+}
+</style>
+</head>
+<body id="top" class="on-dark-host">
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-sprig" viewBox="0 0 40 48">
+    <path d="M20 46c0-10-1-19-4-28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M18 34C9 34 4 29 2 21c9-1 14 4 16 13Z" fill="currentColor"/>
+    <path d="M19 40c8-1 13-5 15-12-8-1-13 4-15 12Z" fill="currentColor" opacity=".78"/>
+    <circle cx="16.5" cy="13.5" r="5.2" fill="var(--berry,#8E1E2E)"/>
+    <circle cx="27" cy="17" r="4.4" fill="var(--berry,#8E1E2E)"/>
+    <circle cx="20.5" cy="23.5" r="4.5" fill="var(--berry,#8E1E2E)"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="demo-bar" role="note" aria-label="Concept demo notice">
+  <span class="demo-bar__tag">Concept demo</span>
+  <span>A website concept for Redberry Floral Chicago, designed by Kresna Studio. Not the official site.</span>
+</div>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="#top" aria-label="Redberry Floral Chicago, back to top">
+      <svg class="sprig brand__sprig" aria-hidden="true"><use href="#i-sprig"></use></svg>
+      <span class="brand__txt"><span class="brand__name">Redberry</span><span class="brand__sub">Floral Chicago</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="#services">What we do</a>
+      <a class="nav__link" href="#holiday">Holiday</a>
+      <a class="nav__link" href="#work">Recent work</a>
+      <a class="nav__link" href="#inquire">Inquiries</a>
+    </nav>
+    <a class="btn btn--forest btn--sm nav__cta" href="mailto:redberryfloral@gmail.com?subject=Floral%20inquiry">Email us <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+    <button class="menu-btn" id="menu-open" type="button" aria-controls="mobile-menu" aria-expanded="false">
+      <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>Menu
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Chicago wedding &amp; event florist</p>
+        <h1 class="hero__title" id="hero-title">Flowers for the days you’ll <em>keep.</em></h1>
+        <p class="hero__lede">Redberry Floral is a Chicago wedding and event florist, filling ceremonies, receptions and long tables with flowers that feel like the people around them.</p>
+        <div class="hero__actions">
+          <a class="btn btn--berry" href="mailto:redberryfloral@gmail.com?subject=Floral%20inquiry">Email the studio <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <a class="link-arrow" href="#work">See recent work <svg class="ico" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+        </div>
+        <ul class="hero__facts">
+          <li><span>Based in</span>Chicago, Illinois</li>
+          <li><span>Flowers for</span>Weddings &amp; events</li>
+          <li><span>Inquiries</span>By email</li>
+        </ul>
+      </div>
+      <figure class="hero__fig">
+        <div class="hero__frame">
+          <img src="assets/img/hero-skyline-bride.webp" width="1500" height="2000" alt="A bride in a white gown holding a pale bouquet on a stone terrace, with the Chicago skyline behind her." fetchpriority="high" decoding="async">
+        </div>
+        <div class="hero__note">
+          <svg class="sprig" aria-hidden="true"><use href="#i-sprig"></use></svg>
+          <p><strong>Flowers for weddings &amp; events</strong><span>Inquiries by email</span></p>
+        </div>
+        <figcaption>Above the city: a Chicago wedding day.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <ul class="marquee__group">
+        <li>Weddings <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Ceremonies <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Receptions <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Holiday centerpieces <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Events <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Chicago, Illinois <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+      </ul>
+      <ul class="marquee__group" data-dup>
+        <li>Weddings <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Ceremonies <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Receptions <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Holiday centerpieces <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Events <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+        <li>Chicago, Illinois <svg class="sprig"><use href="#i-sprig"></use></svg></li>
+      </ul>
+    </div>
+  </div>
+  <p class="sr-only">Weddings, ceremonies, receptions, holiday centerpieces and events in Chicago, Illinois.</p>
+
+  <!-- Intro -->
+  <section class="section intro" id="studio" aria-labelledby="intro-title">
+    <svg class="deco deco--intro" aria-hidden="true" viewBox="0 0 40 48"><use href="#i-sprig"></use></svg>
+    <div class="wrap">
+      <p class="eyebrow reveal">The studio</p>
+      <h2 class="intro__title reveal" id="intro-title">From the first bouquet to the <em>last candle.</em></h2>
+      <div class="intro__grid">
+        <div class="intro__copy reveal">
+          <p class="drop">Redberry Floral is a Chicago wedding and event florist. The work moves between garden ceremonies, candlelit receptions and Christmas centerpieces, with palettes shaped around the couple, the season and the room.</p>
+          <p>Inquiries begin by email. Tell us the date, the place and whatever you are picturing, whether that is a folder of inspiration or one flower you cannot stop thinking about, and the conversation can grow from there.</p>
+          <div class="intro__mark" aria-hidden="true"><svg class="sprig"><use href="#i-sprig"></use></svg><i></i></div>
+        </div>
+        <dl class="glance reveal">
+          <div class="glance__row"><dt>Based in</dt><dd>Chicago, Illinois</dd></div>
+          <div class="glance__row"><dt>Flowers for</dt><dd>Weddings, events and holiday centerpieces</dd></div>
+          <div class="glance__row"><dt>Say hello</dt><dd><a href="mailto:redberryfloral@gmail.com">redberryfloral@gmail.com</a></dd></div>
+          <div class="glance__row"><dt>Follow along</dt><dd><a href="https://www.instagram.com/redberryfloral/" target="_blank" rel="noopener">@redberryfloral on Instagram <svg class="ico" aria-hidden="true"><use href="#i-up-right"></use></svg></a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--cream" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="split-head">
+        <div class="reveal">
+          <p class="eyebrow">What we do</p>
+          <h2 class="section-title" id="services-title">For the vows, and the <em>party after.</em></h2>
+        </div>
+        <p class="split-head__note reveal">Two ways to work with Redberry Floral, both starting with a note about your date, your room and the mood you have in mind.</p>
+      </div>
+
+      <div class="srv">
+        <figure class="srv__fig srv__fig--wide reveal">
+          <img src="assets/img/service-garden-ceremony.webp" width="1320" height="852" alt="A bride and groom exchange vows in a garden, flanked by two white urns of cream and blush flowers and bridesmaids in pale blue." loading="lazy" decoding="async">
+        </figure>
+        <div class="srv__body reveal">
+          <span class="srv__num">01</span>
+          <h3 class="srv__title">Weddings</h3>
+          <p class="srv__text">Bouquets and boutonnieres, ceremony arrangements and the tables that follow. The palette can lean fresh and green, quiet and white, or deep and jewel-toned; it starts with the two of you and the room you have chosen.</p>
+          <ul class="tags" aria-label="Wedding flowers">
+            <li>Bouquets</li><li>Ceremony flowers</li><li>Reception tables</li>
+          </ul>
+          <a class="link-arrow" href="mailto:redberryfloral@gmail.com?subject=Wedding%20floral%20inquiry">Ask about wedding flowers <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="srv srv--flip">
+        <div class="srv__body reveal">
+          <span class="srv__num">02</span>
+          <h3 class="srv__title">Events</h3>
+          <p class="srv__text">Receptions, after-parties and the celebrations around the wedding day. A bar arrangement beside the signature drinks, low centerpieces down a long table, or flowers tucked around a cake: the details that carry the mood of the evening.</p>
+          <ul class="tags" aria-label="Event flowers">
+            <li>Centerpieces</li><li>Bar arrangements</li><li>Cake flowers</li>
+          </ul>
+          <a class="link-arrow" href="mailto:redberryfloral@gmail.com?subject=Event%20floral%20inquiry">Ask about event flowers <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+        <figure class="srv__fig srv__fig--tall reveal">
+          <img src="assets/img/service-bar-arrangement.webp" width="1200" height="1600" alt="A tall arrangement of peach, pink and cream flowers on a marble bar beside a sign that reads Signature Drinks." loading="lazy" decoding="async">
+        </figure>
+      </div>
+
+      <p class="srv__foot reveal">Planning something that sits between the two? <a href="mailto:redberryfloral@gmail.com?subject=Floral%20inquiry">Email the studio</a> and ask.</p>
+    </div>
+  </section>
+
+  <!-- Holiday -->
+  <section class="holiday on-dark" id="holiday" aria-labelledby="holiday-title">
+    <div class="wrap">
+      <div class="holiday__grid">
+        <figure class="holiday__print reveal">
+          <img src="assets/img/holiday-centerpieces.webp" width="1200" height="1074" alt="A Christmas centerpiece of evergreen branches, red berries, white leaves and pinecones with a red ornament, photographed on a brick porch." loading="lazy" decoding="async">
+          <figcaption>Christmas centerpiece, from the studio’s Instagram</figcaption>
+        </figure>
+        <div class="holiday__copy reveal">
+          <p class="eyebrow">Seasonal</p>
+          <h2 class="holiday__title" id="holiday-title">Christmas centerpieces, <em>by order.</em></h2>
+          <p>At the holidays, Redberry Floral shares its Christmas centerpieces on Instagram in small, medium and large sizes, built with evergreens, red berries and pinecones.</p>
+          <p>Orders are taken by email. Write to redberryfloral@gmail.com with the size you have in mind and the date you need it.</p>
+          <ul class="holiday__list">
+            <li><span class="dot" aria-hidden="true"></span>Small, medium and large centerpieces</li>
+            <li><span class="dot" aria-hidden="true"></span>Evergreens, red berries and pinecones</li>
+            <li><span class="dot" aria-hidden="true"></span>Orders taken by email</li>
+          </ul>
+          <div class="holiday__actions">
+            <a class="btn btn--cream" href="mailto:redberryfloral@gmail.com?subject=Holiday%20centerpiece%20order">Email a holiday order <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="link-arrow" href="https://www.instagram.com/redberryfloral/" target="_blank" rel="noopener">See @redberryfloral <svg class="ico" aria-hidden="true"><use href="#i-up-right"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="split-head">
+        <div class="reveal">
+          <p class="eyebrow">Recent work</p>
+          <h2 class="section-title" id="work-title">Lately, <em>in bloom.</em></h2>
+        </div>
+        <p class="split-head__note reveal">A short walk through recent weddings and events. Open any photograph for a closer look.</p>
+      </div>
+
+      <div class="work__filters reveal" role="group" aria-label="Filter photographs">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__n">9</span></button>
+        <button class="chip" type="button" data-filter="weddings" aria-pressed="false">Weddings <span class="chip__n">5</span></button>
+        <button class="chip" type="button" data-filter="details" aria-pressed="false">Details <span class="chip__n">4</span></button>
+      </div>
+
+      <ul class="work__grid" id="gallery">
+        <li class="g-item" data-cat="weddings">
+          <button class="g-open" type="button" aria-label="View larger: Blush and cream bridal bouquet">
+            <span class="g-media"><img src="assets/img/work-blush-bouquet.webp" width="1100" height="1467" alt="A bride in a white strapless gown holding a loose bouquet of cream, blush and pale pink flowers with trailing greenery." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">01</span><span class="g-title">Blush and cream bridal bouquet</span><span class="g-cat">Weddings</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="weddings">
+          <button class="g-open" type="button" aria-label="View larger: Blue and white ceremony flowers">
+            <span class="g-media"><img src="assets/img/work-ceremony-altar.webp" width="1067" height="1376" alt="A bride and groom at a church altar, flanked by two large arrangements of blue and white flowers." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">02</span><span class="g-title">Blue and white ceremony flowers</span><span class="g-cat">Weddings</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="details">
+          <button class="g-open" type="button" aria-label="View larger: Candlelit reception table">
+            <span class="g-media"><img src="assets/img/work-reception-table.webp" width="1100" height="1467" alt="A long wooden reception table set with candles, glasses and small white flower arrangements in warm evening light." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">03</span><span class="g-title">Candlelit reception table</span><span class="g-cat">Details</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="weddings">
+          <button class="g-open" type="button" aria-label="View larger: A toast with white bouquets">
+            <span class="g-media"><img src="assets/img/work-white-bouquets.webp" width="1100" height="1302" alt="A bride and groom laugh with their wedding party, who hold bouquets of white flowers." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">04</span><span class="g-title">A toast with white bouquets</span><span class="g-cat">Weddings</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="weddings">
+          <button class="g-open" type="button" aria-label="View larger: Deep plum and greenery">
+            <span class="g-media"><img src="assets/img/work-plum-bride.webp" width="1072" height="1424" alt="A bride holding a bouquet of deep plum and white flowers beside the groom, with leafy trees behind them." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">05</span><span class="g-title">Deep plum and greenery</span><span class="g-cat">Weddings</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="details">
+          <button class="g-open" type="button" aria-label="View larger: A very patient flower dog">
+            <span class="g-media"><img src="assets/img/work-flower-dog.webp" width="1100" height="1467" alt="A golden retriever looking up through a ring of purple and white flowers." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">06</span><span class="g-title">A very patient flower dog</span><span class="g-cat">Details</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="weddings">
+          <button class="g-open" type="button" aria-label="View larger: Ivy, stone and a summer bouquet">
+            <span class="g-media"><img src="assets/img/work-ivy-couple.webp" width="1100" height="1415" alt="A bride and groom standing close beside an ivy covered brick wall, the bride holding a pale blue and white bouquet." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">07</span><span class="g-title">Ivy, stone and a summer bouquet</span><span class="g-cat">Weddings</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="details">
+          <button class="g-open" type="button" aria-label="View larger: Cake with blue and white blooms">
+            <span class="g-media"><img src="assets/img/work-cake-flowers.webp" width="1067" height="1376" alt="A bride and groom cutting a white wedding cake decorated with blue and white flowers and greenery, the bride holding her bouquet." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">08</span><span class="g-title">Cake with blue and white blooms</span><span class="g-cat">Details</span></span>
+          </button>
+        </li>
+        <li class="g-item" data-cat="details">
+          <button class="g-open" type="button" aria-label="View larger: A last look at the bouquet">
+            <span class="g-media"><img src="assets/img/work-back-bouquet.webp" width="1100" height="1431" alt="A bride and groom embracing, seen from behind, with a white bouquet resting against the groom’s dark suit." loading="lazy" decoding="async"><span class="g-view" aria-hidden="true">View</span></span>
+            <span class="g-meta"><span class="g-num">09</span><span class="g-title">A last look at the bouquet</span><span class="g-cat">Details</span></span>
+          </button>
+        </li>
+      </ul>
+
+      <div class="work__foot reveal">
+        <p>There is more where this came from.</p>
+        <a class="link-arrow" href="https://www.instagram.com/redberryfloral/" target="_blank" rel="noopener">Follow @redberryfloral on Instagram <svg class="ico" aria-hidden="true"><use href="#i-up-right"></use></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquire -->
+  <section class="section inquire" id="inquire" aria-labelledby="inquire-title">
+    <div class="wrap">
+      <div class="inquire__grid">
+        <div class="inquire__copy reveal">
+          <p class="eyebrow">Inquiries</p>
+          <h2 class="section-title" id="inquire-title">Tell us about <em>your day.</em></h2>
+          <p>For weddings, events and holiday centerpiece orders, email the studio. A few lines to start are plenty, and half-formed ideas are welcome.</p>
+          <span class="email-line"><a class="email-link" href="mailto:redberryfloral@gmail.com">redberryfloral@gmail.com</a></span>
+          <div class="copy-row">
+            <button class="btn btn--ghost btn--sm" id="copy-email" type="button"><span id="copy-label">Copy address</span></button>
+            <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+          <p class="inquire__ig">Prefer to browse first? Recent work lives on Instagram at <a href="https://www.instagram.com/redberryfloral/" target="_blank" rel="noopener">@redberryfloral <svg class="ico" aria-hidden="true"><use href="#i-up-right"></use></svg></a></p>
+        </div>
+
+        <div class="note reveal">
+          <span class="note__eyebrow">Start a note</span>
+          <h3 class="note__title">What are you planning?</h3>
+          <fieldset class="pick">
+            <legend>Choose a subject</legend>
+            <div class="pick__opts">
+              <input type="radio" id="subj-wedding" name="subject" value="wedding" checked>
+              <label for="subj-wedding">Wedding florals</label>
+              <input type="radio" id="subj-event" name="subject" value="event">
+              <label for="subj-event">Event florals</label>
+              <input type="radio" id="subj-holiday" name="subject" value="holiday">
+              <label for="subj-holiday">Holiday centerpieces</label>
+            </div>
+          </fieldset>
+          <h3 class="note__sub">A helpful first email</h3>
+          <ul class="checklist">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Your date or season</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Where you are gathering</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>The palette or flowers you love</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Any photos or links you have saved</li>
+          </ul>
+          <a class="btn btn--berry btn--wide" id="email-cta" href="mailto:redberryfloral@gmail.com?subject=Wedding%20floral%20inquiry">Open email draft <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <p class="note__fine">This opens your email app with a short template addressed to redberryfloral@gmail.com.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot" aria-label="Site footer">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a class="brand" href="#top" aria-label="Redberry Floral Chicago, back to top">
+          <svg class="sprig" aria-hidden="true"><use href="#i-sprig"></use></svg>
+          <span class="brand__txt"><span class="brand__name">Redberry</span><span class="brand__sub">Floral Chicago</span></span>
+        </a>
+        <p>Flowers for Chicago weddings, events and the holiday table. Inquiries are welcome by email.</p>
+      </div>
+      <div>
+        <h2 class="foot-h">Explore</h2>
+        <ul class="foot-list">
+          <li><a href="#services">What we do</a></li>
+          <li><a href="#holiday">Holiday centerpieces</a></li>
+          <li><a href="#work">Recent work</a></li>
+          <li><a href="#inquire">Inquiries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-h">Get in touch</h2>
+        <ul class="foot-list">
+          <li><a href="mailto:redberryfloral@gmail.com">redberryfloral@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/redberryfloral/" target="_blank" rel="noopener">@redberryfloral on Instagram <svg class="ico" aria-hidden="true"><use href="#i-up-right"></use></svg></a></li>
+          <li><span class="addr">Chicago, Illinois</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__bottom">
+      <p><strong>Concept demo, not the official website of Redberry Floral Chicago.</strong></p>
+      <p>Concept and design by Kresna Studio. Photographs from the studio’s public Instagram.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile menu -->
+<dialog class="mnav" id="mobile-menu" aria-label="Site menu">
+  <div class="mnav__top">
+    <a class="brand" href="#top" aria-label="Redberry Floral Chicago, back to top">
+      <svg class="sprig" aria-hidden="true"><use href="#i-sprig"></use></svg>
+      <span class="brand__txt"><span class="brand__name">Redberry</span><span class="brand__sub">Floral Chicago</span></span>
+    </a>
+    <button class="mnav__close" id="menu-close" type="button" aria-label="Close menu"><svg class="ico" aria-hidden="true"><use href="#i-x"></use></svg>Close</button>
+  </div>
+  <nav class="mnav__nav" aria-label="Mobile">
+    <a class="mnav__link" href="#services"><span class="num">01</span><span class="txt">What we do</span></a>
+    <a class="mnav__link" href="#holiday"><span class="num">02</span><span class="txt">Holiday centerpieces</span></a>
+    <a class="mnav__link" href="#work"><span class="num">03</span><span class="txt">Recent work</span></a>
+    <a class="mnav__link" href="#inquire"><span class="num">04</span><span class="txt">Inquiries</span></a>
+  </nav>
+  <div class="mnav__foot">
+    <a class="btn btn--cream" href="mailto:redberryfloral@gmail.com?subject=Floral%20inquiry">Email the studio <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+    <a class="mnav__ig" href="https://www.instagram.com/redberryfloral/" target="_blank" rel="noopener">@redberryfloral on Instagram <svg class="ico" aria-hidden="true"><use href="#i-up-right"></use></svg></a>
+    <p class="mnav__note">Concept demo by Kresna Studio. Not the official website of Redberry Floral Chicago.</p>
+  </div>
+</dialog>
+
+<!-- Lightbox -->
+<dialog class="lb" id="lightbox" aria-labelledby="lb-title">
+  <div class="lb__bar">
+    <span class="lb__count" id="lb-count">01 / 09</span>
+    <button class="lb__close" id="lb-close" type="button" aria-label="Close image viewer"><svg class="ico" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  </div>
+  <figure class="lb__fig">
+    <img class="lb__img" id="lb-img" alt="">
+    <figcaption class="lb__cap"><span class="lb__cat" id="lb-cat"></span><strong class="lb__title" id="lb-title">Image viewer</strong></figcaption>
+  </figure>
+  <div class="lb__foot">
+    <button class="lb__nav-btn" id="lb-prev" type="button" aria-label="Previous image"><svg class="ico" aria-hidden="true"><use href="#i-arrow-left"></use></svg><span>Prev</span></button>
+    <span class="lb__hint" aria-hidden="true">Use arrow keys to browse</span>
+    <button class="lb__nav-btn" id="lb-next" type="button" aria-label="Next image"><span>Next</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var doc=document;
+  var EMAIL='redberryfloral@gmail.com';
+  var $=function(id){return doc.getElementById(id);};
+  var $$=function(sel,root){return Array.prototype.slice.call((root||doc).querySelectorAll(sel));};
+
+  /* Mobile menu */
+  var menu=$('mobile-menu'), menuOpen=$('menu-open'), menuClose=$('menu-close');
+  function openMenu(){
+    if(!menu||!menuOpen) return;
+    if(typeof menu.showModal==='function'){ if(!menu.open) menu.showModal(); } else { menu.setAttribute('open',''); }
+    menuOpen.setAttribute('aria-expanded','true');
+  }
+  function closeMenu(){
+    if(!menu) return;
+    if(menu.open){ menu.close(); } else { menu.removeAttribute('open'); }
+    if(menuOpen) menuOpen.setAttribute('aria-expanded','false');
+  }
+  if(menu&&menuOpen){
+    menuOpen.addEventListener('click',openMenu);
+    if(menuClose) menuClose.addEventListener('click',closeMenu);
+    menu.addEventListener('close',function(){ menuOpen.setAttribute('aria-expanded','false'); });
+    menu.addEventListener('click',function(e){ if(e.target===menu) closeMenu(); });
+    $$('a[href]',menu).forEach(function(a){ a.addEventListener('click',closeMenu); });
+  }
+
+  /* Header shadow on scroll */
+  var head=doc.querySelector('.site-head');
+  if(head){
+    var onScroll=function(){ head.classList.toggle('is-scrolled', window.scrollY>8); };
+    window.addEventListener('scroll',onScroll,{passive:true});
+    onScroll();
+  }
+
+  /* Reveal on scroll */
+  var reveals=$$('.reveal');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{rootMargin:'0px 0px -6% 0px',threshold:0.08});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* Gallery filter */
+  var chips=$$('.chip');
+  var items=$$('.g-item');
+  function applyFilter(f){
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter')===f ? 'true':'false'); });
+    items.forEach(function(it){
+      if(f==='all'||it.getAttribute('data-cat')===f){ it.removeAttribute('hidden'); } else { it.setAttribute('hidden',''); }
+    });
+  }
+  chips.forEach(function(c){ c.addEventListener('click',function(){ applyFilter(c.getAttribute('data-filter')); }); });
+
+  /* Lightbox */
+  var lb=$('lightbox'), lbImg=$('lb-img'), lbTitle=$('lb-title'), lbCat=$('lb-cat'), lbCount=$('lb-count'), lbPrev=$('lb-prev'), lbNext=$('lb-next');
+  var current=0, list=[];
+  function visibleItems(){ return items.filter(function(it){ return !it.hasAttribute('hidden'); }); }
+  function show(i){
+    if(!list.length) return;
+    current=(i%list.length+list.length)%list.length;
+    var it=list[current];
+    var img=it.querySelector('img');
+    var title=it.querySelector('.g-title').textContent.trim();
+    var cat=it.querySelector('.g-cat').textContent.trim();
+    lbImg.src=img.getAttribute('src');
+    lbImg.alt=img.getAttribute('alt')||'';
+    lbTitle.textContent=title;
+    lbCat.textContent=cat;
+    lbCount.textContent=(current+1<10?'0':'')+(current+1)+' / '+(list.length<10?'0':'')+list.length;
+    var single=list.length<2;
+    if(lbPrev) lbPrev.disabled=single;
+    if(lbNext) lbNext.disabled=single;
+  }
+  function openLb(item){
+    list=visibleItems();
+    current=list.indexOf(item);
+    if(current<0) current=0;
+    show(current);
+    if(typeof lb.showModal==='function'){ if(!lb.open) lb.showModal(); } else { lb.setAttribute('open',''); }
+    doc.documentElement.classList.add('lb-open');
+  }
+  function closeLb(){
+    if(lb.open){ lb.close(); } else { lb.removeAttribute('open'); }
+    doc.documentElement.classList.remove('lb-open');
+  }
+  if(lb){
+    items.forEach(function(it){
+      var btn=it.querySelector('.g-open');
+      if(btn) btn.addEventListener('click',function(){ openLb(it); });
+    });
+    $('lb-close').addEventListener('click',closeLb);
+    lbPrev.addEventListener('click',function(){ show(current-1); });
+    lbNext.addEventListener('click',function(){ show(current+1); });
+    lb.addEventListener('close',function(){ doc.documentElement.classList.remove('lb-open'); });
+    lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
+    lb.addEventListener('keydown',function(e){
+      if(e.key==='ArrowLeft'){ e.preventDefault(); show(current-1); }
+      else if(e.key==='ArrowRight'){ e.preventDefault(); show(current+1); }
+    });
+  }
+
+  /* Copy email */
+  var copyBtn=$('copy-email'), copyLabel=$('copy-label'), copyStatus=$('copy-status'), copyTimer=null;
+  function legacyCopy(text){
+    var ta=doc.createElement('textarea');
+    ta.value=text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='0'; ta.style.left='0'; ta.style.opacity='0';
+    doc.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,text.length);
+    var ok=false;
+    try{ ok=doc.execCommand('copy'); }catch(err){ ok=false; }
+    ta.remove();
+    return ok;
+  }
+  function copyEmail(){
+    var done=function(ok){
+      if(copyLabel) copyLabel.textContent=ok?'Copied':'Copy address';
+      if(copyStatus) copyStatus.textContent=ok?'Email address copied.':'Copy failed. The address is '+EMAIL;
+      if(copyTimer) clearTimeout(copyTimer);
+      copyTimer=setTimeout(function(){
+        if(copyLabel) copyLabel.textContent='Copy address';
+        if(copyStatus) copyStatus.textContent='';
+      },2800);
+    };
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(EMAIL).then(function(){ done(true); },function(){ done(legacyCopy(EMAIL)); });
+    } else {
+      done(legacyCopy(EMAIL));
+    }
+  }
+  if(copyBtn) copyBtn.addEventListener('click',copyEmail);
+
+  /* Email draft */
+  var cta=$('email-cta');
+  var radios=$$('input[name="subject"]');
+  var templates={
+    wedding:{subject:'Wedding floral inquiry', intro:'I\u2019d love to talk about flowers for my wedding.'},
+    event:{subject:'Event floral inquiry', intro:'I\u2019d love to talk about flowers for an event.'},
+    holiday:{subject:'Holiday centerpiece order', intro:'I\u2019d love to order holiday centerpieces.'}
+  };
+  function buildMailto(kind){
+    var t=templates[kind]||templates.wedding;
+    var body='Hi Redberry Floral,\n\n'+t.intro+'\n\nDate:\nLocation:\nWhat I\u2019m picturing:\n\nThank you,\n';
+    return 'mailto:'+EMAIL+'?subject='+encodeURIComponent(t.subject)+'&body='+encodeURIComponent(body);
+  }
+  function syncSubject(){
+    if(!cta) return;
+    var sel=null;
+    radios.forEach(function(r){ if(r.checked) sel=r; });
+    var kind=sel?sel.value:'wedding';
+    cta.setAttribute('href',buildMailto(kind));
+    cta.setAttribute('data-subject',kind);
+  }
+  radios.forEach(function(r){ r.addEventListener('change',syncSubject); });
+  syncSubject();
+})();
+</script>
+</body>
+</html>
